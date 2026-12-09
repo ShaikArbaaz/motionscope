@@ -149,8 +149,7 @@ motionscope/
 
 ---
 
-## References
+## Contributors
 
-- Bewley et al. (2016) — [SORT: Simple Online and Realtime Tracking](https://arxiv.org/abs/1602.00763)  
-- [OpenCV MOG2 Background Subtractor](https://docs.opencv.org/4.x/d7/d7b/classcv_1_1BackgroundSubtractorMOG2.html)  
-- [LearnOpenCV — Moving Object Detection](https://learnopencv.com/moving-object-detection-with-opencv/)
+- [V Shreya](https://github.com/ShreyaVijaykumar)
+- [Shaik Arbaaz](https://github.com/ShaikArbaaz)
